@@ -25,6 +25,8 @@ from gensim.models import Word2Vec
 from tqdm import tqdm
 
 
+import utils.transport
+import utils.session
 class BaseEmbedding(ABC):
     """Abstract base class for all embedding implementations."""
     
